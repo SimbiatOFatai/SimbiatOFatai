@@ -35,6 +35,20 @@ I am currently extending my research capabilities into genomics, transcriptomics
 - Enzyme inhibition assays
 - GC-MS, HPLC and LC-MS data interpretation
 - Integration of experimental and computational findings
+- ### Featured Research Project
+
+####[EGFR Molecular Docking Protocol Validation](https://github.com/SimbiatOFatai/egfr-molecular-docking-validation)
+
+Evaluated crystallographic binding-pose recovery using
+Glide XP and independently verified structural agreement
+using Python and RDKit.
+
+- Crystallographic heavy-atom RMSD: 0.229 Å
+- Chemical identity verification using InChIKeys
+- Reproducible post-docking data analysis
+
+**Tools:** Schrödinger Maestro, Python, Pandas,
+Matplotlib and RDKit.
 
 ### Skills Under Development
 - Python and R for biological data analysis

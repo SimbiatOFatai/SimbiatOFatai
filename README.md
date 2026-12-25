@@ -57,8 +57,17 @@ Matplotlib and RDKit.
 
 ## Research Outputs
 
-- Comparative network pharmacology investigation of Stachytarpheta jamaicensis fractions in lung cancer — Research Square preprint.
-- Structure-based investigation of EGFR therapeutic resistance — manuscript under review.
+### Peer-Reviewed Publication
+
+**Fatai, S. O.**, & Daud, M. O. (2026). Central ring size governs hydrogen-bond partner selection in a purine–pyrazolo series: structure-based virtual screening against the EGFR T790M/C797S mutant. *Dutse Journal of Pure and Applied Sciences, 12*(4b), 358–376.
+
+[View Publication](https://www.ajol.info/index.php/dujopas/article/view/345510)
+
+### Preprint
+
+Lambe, M. O., Owolarafe, T. A., & **Fatai, S. O.** (2026). Comparative network pharmacology analysis of ethyl acetate, n-butanol and residual fractions of *Stachytarpheta jamaicensis* against lung cancer. *Research Square*.
+
+[View Preprint](https://doi.org/10.21203/rs.3.rs-11447450/v1)
 
 ## Education and Professional Development
 
